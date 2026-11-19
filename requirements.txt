@@ -1,0 +1,5 @@
+chess>=1.10
+zstandard>=0.22
+numpy>=1.26
+pandas>=2.1
+pytest>=7.0
