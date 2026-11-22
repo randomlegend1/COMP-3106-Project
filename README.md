@@ -48,18 +48,27 @@ python src/build_dataset.py data/raw/*.pgn.zst --out data/features.csv
 ## 3. Train and test
 
 ```bash
-python src/evaluate.py data/features.csv                     # all features
-python src/evaluate.py data/features.csv --features time     # clock features only
-python src/evaluate.py data/features.csv --features quality  # move-quality features only
+python src/evaluate.py
 ```
 
-It prints these and saves them to `results/`:
+The settings are at the top of `main()` in `src/evaluate.py`. Change them there before running:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `features_csv` | `"data/features.csv"` | the features file to read |
+| `feature_set` | `"all"` | which features to use: `"all"`, `"time"` (clock only) or `"quality"` (move quality only) |
+| `min_games` | `25` | how many games a player needs to be included |
+| `n_brackets` | `4` | how many rating brackets |
+| `seed` | `42` | changes which players end up in the test set |
+| `results_dir` | `"results"` | where the results are saved |
+
+To compare feature sets, run it once with each `feature_set`. The result files are named after the feature set, so the runs don't overwrite each other.
+
+It prints these and saves them to `results_dir`:
 
 - **Single game:** accuracy, macro F1 and off-by-one accuracy for Naive Bayes and the two baselines, plus the Naive Bayes confusion matrix.
 - **Several games:** each test player's first 1, 5, 10, 25 and 50 games combined into one guess.
 - **Games needed:** the fewest games where Naive Bayes is within 2 percentage points of its accuracy at the largest number of games.
-
-`--min-games` (default 25) sets how many games a player needs to be included. `--seed` changes which players end up in the test set.
 
 ## Testing without real data
 
@@ -68,8 +77,10 @@ It prints these and saves them to `results/`:
 ```bash
 python tools/make_fake_pgn.py --out data/raw/fake.pgn.zst
 python src/build_dataset.py data/raw/fake.pgn.zst --out data/fake_features.csv
-python src/evaluate.py data/fake_features.csv --results-dir data/fake_results   # keeps fake numbers out of results/
+python src/evaluate.py
 ```
+
+Before the last command, set `features_csv = "data/fake_features.csv"` and `results_dir = "data/fake_results"` in `main()`, so the fake numbers don't overwrite the real ones in `results/`. Change them back afterwards.
 
 Unit tests (features worked out by hand, Naive Bayes, baselines, the split):
 
