@@ -5,9 +5,9 @@ For the code mark, the TA also looks at our GitHub commit history. They want to 
 
 | Week | Goal from the proposal | Status |
 |---|---|---|
-| Nov 9–13 | Repo, download data, read and filter games, features | Code done, needs real data |
-| Nov 16–20 | Group by player, split, Naive Bayes + combining games, baselines | Code done, needs real data |
-| Nov 23–27 | Decision tree + k-NN, 5-fold tuning, 1-to-50-game tests, feature comparisons | |
+| Nov 9–13 | Repo, download data, read and filter games, features | Done (Jan 2018: 1,685 players with 25+ games) |
+| Nov 16–20 | Group by player, split, Naive Bayes + combining games, baselines | Done |
+| Nov 23–27 | Decision tree + k-NN, 5-fold tuning, 1-to-50-game tests, feature comparisons | Done, results in `results/` |
 | Nov 30–Dec 4 | Random-split comparison, error analysis, demo, start report | |
 | Dec 7–11 | Demo, finish report + README, submit | |
 
@@ -18,8 +18,8 @@ About the same amount of work each, and each of us commits our own part from our
 | | Jonathan | Ray |
 |---|---|---|
 | Weeks 1–2 | Reading Lichess files, filtering, features (`pgn_reader`, `features`, `build_dataset`) | Split, Naive Bayes, baselines, scores (`split`, `naive_bayes`, `baselines`, `metrics`, `evaluate`) |
-| Week 3 | 1-to-50-game tests, feature comparisons, plots | k-NN + decision tree, 5-fold tuning |
-| Week 4 | Demo | Random-split comparison, error analysis |
+| Week 3 | k-NN + decision tree, 5-fold tuning, 1-to-50-game tests, feature comparisons, plots | Reviews the week 3 pull request |
+| Week 4 | Reviews the week 4 pull requests | Random-split comparison, error analysis, demo |
 | Report | Introduction + related work, dataset, half of results | Methods, discussion, half of results |
 | Both | Unit tests for your own code, README sections for your own code, reviewing the other's pull requests, demo practice |
 
@@ -52,7 +52,7 @@ How to commit:
 ### If there aren't enough players
 Try these in order:
 1. Add another month or two (`build_dataset.py data/raw/*.pgn.zst`).
-2. Lower the minimum: `evaluate.py --min-games 15`. Then we won't be able to test 25 or 50 games.
+2. Lower the minimum: set `min_games = 15` at the top of `main()` in `evaluate.py` (and `experiments.py`). Then we won't be able to test 25 or 50 games.
 3. Last resort: get engine scores for games that don't have them by running Stockfish ourselves (through python-chess). It's slow, so only do it on some games.
 
 Whatever we change, the report should say it's a change from the proposal.
@@ -61,14 +61,14 @@ Whatever we change, the report should say it's a change from the proposal.
 
 ## Week 3 (Nov 23–27): the other two models and the main tests
 
-**Ray: decision tree + k-NN** (new file `src/models.py`)
+**Jonathan: decision tree + k-NN** (`src/fill_missing.py`, `src/knn.py`, `src/decision_tree.py`, `src/tuning.py`)
 - [ ] **k-NN:** write it ourselves, it's short. Put the features on the same scale first (subtract the training mean, divide by the training standard deviation), then take a majority vote of the k closest training games. Tune `k`.
-- [ ] **Decision tree:** use scikit-learn's `DecisionTreeClassifier(criterion="entropy")`. The project rules allow any tools, and writing a tree from scratch would eat the week. Tune `max_depth`.
+- [ ] **Decision tree:** use scikit-learn's `DecisionTreeClassifier(criterion="entropy")`. The spec doesn't say every method has to be written from scratch, and writing a tree ourselves would eat the week. Tune `max_depth`.
 - [ ] Both need missing values filled in first. Use each feature's median from the training set.
 - [ ] Tune with **5-fold cross-validation on the training players only**, keeping each player's games in one fold (scikit-learn's `GroupKFold` does this).
 - [ ] Combine games like the proposal says: average each model's probabilities over the n games.
 
-**Jonathan: experiments + plots** (add to `evaluate.py` or make `src/experiments.py`)
+**Jonathan: experiments + plots** (`src/experiments.py`, `src/plots.py`)
 - [ ] Run the 1, 5, 10, 25 and 50-game test for all 3 models and both baselines.
 - [ ] Compare features: time only vs quality only vs all, for every model.
 - [ ] Plots saved to `results/` (matplotlib): accuracy vs number of games (one line per model), probability on the right bracket vs number of games, and the confusion matrix.
@@ -85,7 +85,7 @@ Each of us should commit at least 2 or 3 times this week.
 - [ ] Error analysis: which brackets get mixed up, which features matter most (the decision tree shows this), and whether combining games makes Naive Bayes too confident. It assumes games are independent, and they aren't fully.
 - [ ] Extra if there's time: tilt. Do players look weaker to the model right after a loss? The games have times, so we can find back-to-back games.
 
-**Demo (Jonathan)**
+**Demo (Ray)**
 - [ ] `src/demo.py`: type a Lichess username → download their recent 5+0 games from the Lichess API (`https://lichess.org/api/games/user/{name}?perfType=blitz&clocks=true&evals=true&max=50`) → work out the features → show the bracket probabilities changing game by game (`running_proba` in `naive_bayes.py`).
 - [ ] Games without engine scores: run Stockfish at a low depth through `chess.engine`. Install Stockfish on the demo laptop from stockfishchess.org.
 - [ ] Keep it simple and reliable: a clean printout in the terminal plus one chart is enough.
