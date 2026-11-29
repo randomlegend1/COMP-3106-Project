@@ -45,7 +45,9 @@ python src/build_dataset.py data/raw/*.pgn.zst --out data/features.csv
 
 `--max-games 200000` stops early, for a quick test. `--time-control 180+0` uses 3+0 games instead.
 
-## 3. Train and test
+**What we used:** `lichess_db_standard_rated_2018-01.pgn.zst` (January 2018). It read 17,945,784 games and kept 171,108 of them, which gave 1,685 players with 25+ games and 409 with 50+. Everything in `results/` comes from this file with the default settings (`min_games = 25`, `seed = 42`).
+
+## 3. Naive Bayes on its own (week 2)
 
 ```bash
 python src/evaluate.py
@@ -70,6 +72,35 @@ It prints these and saves them to `results_dir`:
 - **Several games:** each test player's first 1, 5, 10, 25 and 50 games combined into one guess.
 - **Games needed:** the fewest games where Naive Bayes is within 2 percentage points of its accuracy at the largest number of games.
 
+## 4. Compare all the models (week 3)
+
+```bash
+python src/experiments.py   # tunes, trains and tests every model with all 3 feature sets
+python src/plots.py         # makes the charts from what experiments.py saved
+```
+
+`experiments.py` does this for each feature set (all, time only, quality only):
+
+1. Picks `k` for k-NN and `max_depth` for the decision tree with 5-fold cross-validation on the training players only.
+2. Trains Naive Bayes, k-NN, the decision tree and the two baselines on all the training players.
+3. Tests them on single games, then on each test player's first 1, 5, 10, 25 and 50 games combined.
+4. Works out "games needed" for each model.
+
+The settings are at the top of `main()` in `src/experiments.py`, the same as `evaluate.py`, plus `feature_sets`, `k_values` and `depths` (the values tried in tuning). It takes a few minutes on the real data, mostly k-NN.
+
+It saves these to `results/`:
+
+| File | What's in it |
+|---|---|
+| `all_models_single_game.csv` | accuracy, macro F1, off-by-one accuracy and probability on the right bracket, one game at a time |
+| `all_models_several_games.csv` | the same scores after 1, 5, 10, 25 and 50 games |
+| `games_needed.csv` | games needed for each model and feature set |
+| `tuning.csv` | the 5-fold score for every `k` and `max_depth` we tried |
+| `confusion_matrices.csv` | confusion matrices for every model (single game and each number of games) |
+| `experiments_summary.json` | brackets, number of players and games, the picked `k` and `max_depth`, and how much each feature helped the tree |
+
+`plots.py` then makes `accuracy_vs_games.png`, `confidence_vs_games.png`, `feature_comparison.png`, `confusion_matrices.png` and `tuning.png`.
+
 ## Testing without real data
 
 `tools/make_fake_pgn.py` makes a fake Lichess-style file with random games. It also adds games our filters should throw out, to check they work. **The results from fake data mean nothing.** It's only for checking the code runs.
@@ -80,9 +111,9 @@ python src/build_dataset.py data/raw/fake.pgn.zst --out data/fake_features.csv
 python src/evaluate.py
 ```
 
-Before the last command, set `features_csv = "data/fake_features.csv"` and `results_dir = "data/fake_results"` in `main()`, so the fake numbers don't overwrite the real ones in `results/`. Change them back afterwards.
+Before the last command, set `features_csv = "data/fake_features.csv"` and `results_dir = "data/fake_results"` in `main()`, so the fake numbers don't overwrite the real ones in `results/`. Change them back afterwards. It's the same for `experiments.py`, and for `plots.py` set `results_dir = "data/fake_results"`.
 
-Unit tests (features worked out by hand, Naive Bayes, baselines, the split):
+Unit tests (features worked out by hand, Naive Bayes, k-NN, the tree, tuning, baselines, the split and the experiment tables):
 
 ```bash
 pytest
@@ -107,6 +138,14 @@ Engine scores are capped at 10 pawns either way, and a forced mate counts as 10.
 
 **Gaussian Naive Bayes** (`src/naive_bayes.py`, written from scratch like Assignment 2): for each bracket it stores the prior and the mean and variance of each feature. To combine games, we treat each game as separate evidence and multiply the probabilities. In the code we add logs instead, so the numbers don't round to 0. Missing features are left out.
 
+**k-nearest neighbour** (`src/knn.py`, written from scratch): puts every feature on the same scale (subtract the training mean, divide by the training standard deviation), finds the `k` closest training games, and takes a vote. The share of votes for each bracket is its probability.
+
+**Decision tree** (`src/decision_tree.py`): scikit-learn's `DecisionTreeClassifier` with `criterion="entropy"`, so it splits on information gain. Every leaf needs at least 20 training games.
+
+k-NN and the tree can't handle missing features, so those are filled in with the training median first (`src/fill_missing.py`). To combine several games, they average their probabilities over the games.
+
+**Tuning** (`src/tuning.py`): 5-fold cross-validation on the training players only, with each player's games kept in one fold (scikit-learn's `GroupKFold`). We pick the `k` and `max_depth` with the best average macro F1.
+
 **Baselines** (`src/baselines.py`): always guess the most common bracket, or guess using centipawn loss alone (the bracket whose typical centipawn loss is closest).
 
 ## Files
@@ -120,11 +159,17 @@ src/
   naive_bayes.py     Gaussian Naive Bayes + combining games
   baselines.py       the two baselines
   metrics.py         accuracy, macro F1, off-by-one accuracy, confusion matrix
-  evaluate.py        trains everything, then prints and saves the results   (week 2)
+  evaluate.py        Naive Bayes + baselines, prints and saves the results   (week 2)
+  fill_missing.py    fills in missing features with the training median
+  knn.py             k-nearest neighbour
+  decision_tree.py   decision tree
+  tuning.py          5-fold cross-validation by player, to pick k and max_depth
+  experiments.py     every model, every feature set, 1 to 50 games   (week 3)
+  plots.py           charts for the report
 tools/make_fake_pgn.py   fake data for testing
 tests/                   unit tests
 ```
 
 ## Still to do
 
-Decision tree and k-NN tuned with 5-fold cross-validation, the 1-to-50-game test for every model, the feature comparisons, the random-split comparison, error analysis, and the demo. See `PLAN.md`.
+The random-split comparison, error analysis, and the demo. See `PLAN.md`.

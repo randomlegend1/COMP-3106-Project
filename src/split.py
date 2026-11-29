@@ -44,7 +44,8 @@ def add_brackets(df, cutoffs):
 
     return df
 
-# brackets are <1300, 1300-1549, 1550-1799 or 1800+
+# Names for printing, e.g. [1300, 1550, 1800] -> <1300, 1300-1549, 1550-1799, 1800+
+# (the real cut-offs come from the training players, see bracket_cutoffs)
 def bracket_names(cutoffs):
     names = [f"<{cutoffs[0]}"]
     for low, high in zip(cutoffs[:-1], cutoffs[1:]):

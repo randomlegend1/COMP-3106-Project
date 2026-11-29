@@ -1,0 +1,51 @@
+{
+  "min_games": 25,
+  "seed": 42,
+  "bracket_cutoffs": [
+    1318,
+    1535,
+    1763
+  ],
+  "bracket_names": [
+    "<1318",
+    "1318-1534",
+    "1535-1762",
+    "1763+"
+  ],
+  "train_players": 1348,
+  "test_players": 337,
+  "train_games": 61246,
+  "test_games": 15896,
+  "settings_per_feature_set": {
+    "all": {
+      "best_k": 51,
+      "best_max_depth": 12,
+      "tree_feature_importance": {
+        "avg_sec_per_move": 0.21705564539610891,
+        "clock_used": 0.08548845737734272,
+        "close_vs_decided_time": 0.13138940775724095,
+        "time_at_first_blunder": 0.184474347572625,
+        "avg_cp_loss": 0.364453305532499,
+        "num_blunders": 0.017138836364183462
+      }
+    },
+    "time": {
+      "best_k": 25,
+      "best_max_depth": 12,
+      "tree_feature_importance": {
+        "avg_sec_per_move": 0.3543075218590735,
+        "clock_used": 0.13832191918984424,
+        "close_vs_decided_time": 0.200441949472369,
+        "time_at_first_blunder": 0.3069286094787133
+      }
+    },
+    "quality": {
+      "best_k": 51,
+      "best_max_depth": 15,
+      "tree_feature_importance": {
+        "avg_cp_loss": 0.9306701248207323,
+        "num_blunders": 0.06932987517926764
+      }
+    }
+  }
+}

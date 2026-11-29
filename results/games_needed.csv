@@ -1,0 +1,10 @@
+feature_set,model,games_needed,compared_with_n,players
+all,Naive Bayes,50,50,87
+all,k-NN,25,50,87
+all,Decision tree,5,50,87
+time,Naive Bayes,25,50,87
+time,k-NN,50,50,87
+time,Decision tree,25,50,87
+quality,Naive Bayes,50,50,87
+quality,k-NN,25,50,87
+quality,Decision tree,10,50,87

@@ -1,4 +1,4 @@
-"""Train Naive Bayes and test it against the baselins
+"""Train Naive Bayes and test it against the baselines
 
 Tests (on test data):
   1. Single game: guess the bracket from each game
@@ -84,21 +84,21 @@ def several_games_results(test, feature_cols, nb, majority, rule, n_brackets, on
 
     return pd.DataFrame(rows)
 
-def games_needed(results, margin=0.02):
-    """Fewest games where Naive Bayes gets within 2 percentage points of its accuracy at the biggest n."""
-    nb = results[results["model"] == "Naive Bayes"].sort_values("games_per_player")
-    if nb.empty:
+def games_needed(results, model="Naive Bayes", margin=0.02):
+    """Fewest games where the model gets within 2 percentage points of its accuracy at the biggest n."""
+    rows = results[results["model"] == model].sort_values("games_per_player")
+    if rows.empty:
         return None, None
-    best = nb["accuracy"].iloc[-1]
-    close_enough = nb[nb["accuracy"] >= best - margin]
-    return int(close_enough["games_per_player"].iloc[0]), int(nb["games_per_player"].iloc[-1])
+    best = rows["accuracy"].iloc[-1]
+    close_enough = rows[rows["accuracy"] >= best - margin]
+    return int(close_enough["games_per_player"].iloc[0]), int(rows["games_per_player"].iloc[-1])
 
 def main():
     features_csv = "data/features.csv"
     feature_set = "all"  # "all", "time" or "quality"
     min_games = 25
     n_brackets = 4
-    seed = 100
+    seed = 42
     results_dir = "results"
 
     feature_cols = FEATURE_SETS[feature_set]
