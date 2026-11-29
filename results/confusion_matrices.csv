@@ -1,0 +1,865 @@
+feature_set,model,games,actual,predicted,count
+all,Naive Bayes,single,<1318,<1318,1353
+all,Naive Bayes,single,<1318,1318-1534,370
+all,Naive Bayes,single,<1318,1535-1762,532
+all,Naive Bayes,single,<1318,1763+,1047
+all,Naive Bayes,single,1318-1534,<1318,817
+all,Naive Bayes,single,1318-1534,1318-1534,356
+all,Naive Bayes,single,1318-1534,1535-1762,722
+all,Naive Bayes,single,1318-1534,1763+,1569
+all,Naive Bayes,single,1535-1762,<1318,780
+all,Naive Bayes,single,1535-1762,1318-1534,376
+all,Naive Bayes,single,1535-1762,1535-1762,695
+all,Naive Bayes,single,1535-1762,1763+,2466
+all,Naive Bayes,single,1763+,<1318,491
+all,Naive Bayes,single,1763+,1318-1534,325
+all,Naive Bayes,single,1763+,1535-1762,695
+all,Naive Bayes,single,1763+,1763+,3302
+all,k-NN,single,<1318,<1318,1686
+all,k-NN,single,<1318,1318-1534,562
+all,k-NN,single,<1318,1535-1762,423
+all,k-NN,single,<1318,1763+,631
+all,k-NN,single,1318-1534,<1318,1058
+all,k-NN,single,1318-1534,1318-1534,632
+all,k-NN,single,1318-1534,1535-1762,612
+all,k-NN,single,1318-1534,1763+,1162
+all,k-NN,single,1535-1762,<1318,902
+all,k-NN,single,1535-1762,1318-1534,776
+all,k-NN,single,1535-1762,1535-1762,787
+all,k-NN,single,1535-1762,1763+,1852
+all,k-NN,single,1763+,<1318,605
+all,k-NN,single,1763+,1318-1534,615
+all,k-NN,single,1763+,1535-1762,791
+all,k-NN,single,1763+,1763+,2802
+all,Decision tree,single,<1318,<1318,1677
+all,Decision tree,single,<1318,1318-1534,476
+all,Decision tree,single,<1318,1535-1762,465
+all,Decision tree,single,<1318,1763+,684
+all,Decision tree,single,1318-1534,<1318,1093
+all,Decision tree,single,1318-1534,1318-1534,520
+all,Decision tree,single,1318-1534,1535-1762,663
+all,Decision tree,single,1318-1534,1763+,1188
+all,Decision tree,single,1535-1762,<1318,987
+all,Decision tree,single,1535-1762,1318-1534,599
+all,Decision tree,single,1535-1762,1535-1762,757
+all,Decision tree,single,1535-1762,1763+,1974
+all,Decision tree,single,1763+,<1318,720
+all,Decision tree,single,1763+,1318-1534,490
+all,Decision tree,single,1763+,1535-1762,816
+all,Decision tree,single,1763+,1763+,2787
+all,Naive Bayes,1,<1318,<1318,39
+all,Naive Bayes,1,<1318,1318-1534,7
+all,Naive Bayes,1,<1318,1535-1762,10
+all,Naive Bayes,1,<1318,1763+,19
+all,Naive Bayes,1,1318-1534,<1318,22
+all,Naive Bayes,1,1318-1534,1318-1534,7
+all,Naive Bayes,1,1318-1534,1535-1762,15
+all,Naive Bayes,1,1318-1534,1763+,37
+all,Naive Bayes,1,1535-1762,<1318,21
+all,Naive Bayes,1,1535-1762,1318-1534,9
+all,Naive Bayes,1,1535-1762,1535-1762,14
+all,Naive Bayes,1,1535-1762,1763+,43
+all,Naive Bayes,1,1763+,<1318,10
+all,Naive Bayes,1,1763+,1318-1534,5
+all,Naive Bayes,1,1763+,1535-1762,15
+all,Naive Bayes,1,1763+,1763+,64
+all,k-NN,1,<1318,<1318,47
+all,k-NN,1,<1318,1318-1534,11
+all,k-NN,1,<1318,1535-1762,8
+all,k-NN,1,<1318,1763+,9
+all,k-NN,1,1318-1534,<1318,25
+all,k-NN,1,1318-1534,1318-1534,19
+all,k-NN,1,1318-1534,1535-1762,13
+all,k-NN,1,1318-1534,1763+,24
+all,k-NN,1,1535-1762,<1318,25
+all,k-NN,1,1535-1762,1318-1534,14
+all,k-NN,1,1535-1762,1535-1762,15
+all,k-NN,1,1535-1762,1763+,33
+all,k-NN,1,1763+,<1318,15
+all,k-NN,1,1763+,1318-1534,11
+all,k-NN,1,1763+,1535-1762,15
+all,k-NN,1,1763+,1763+,53
+all,Decision tree,1,<1318,<1318,42
+all,Decision tree,1,<1318,1318-1534,10
+all,Decision tree,1,<1318,1535-1762,12
+all,Decision tree,1,<1318,1763+,11
+all,Decision tree,1,1318-1534,<1318,29
+all,Decision tree,1,1318-1534,1318-1534,15
+all,Decision tree,1,1318-1534,1535-1762,13
+all,Decision tree,1,1318-1534,1763+,24
+all,Decision tree,1,1535-1762,<1318,21
+all,Decision tree,1,1535-1762,1318-1534,13
+all,Decision tree,1,1535-1762,1535-1762,17
+all,Decision tree,1,1535-1762,1763+,36
+all,Decision tree,1,1763+,<1318,16
+all,Decision tree,1,1763+,1318-1534,13
+all,Decision tree,1,1763+,1535-1762,18
+all,Decision tree,1,1763+,1763+,47
+all,Naive Bayes,5,<1318,<1318,46
+all,Naive Bayes,5,<1318,1318-1534,13
+all,Naive Bayes,5,<1318,1535-1762,10
+all,Naive Bayes,5,<1318,1763+,6
+all,Naive Bayes,5,1318-1534,<1318,15
+all,Naive Bayes,5,1318-1534,1318-1534,25
+all,Naive Bayes,5,1318-1534,1535-1762,21
+all,Naive Bayes,5,1318-1534,1763+,20
+all,Naive Bayes,5,1535-1762,<1318,10
+all,Naive Bayes,5,1535-1762,1318-1534,15
+all,Naive Bayes,5,1535-1762,1535-1762,28
+all,Naive Bayes,5,1535-1762,1763+,34
+all,Naive Bayes,5,1763+,<1318,1
+all,Naive Bayes,5,1763+,1318-1534,13
+all,Naive Bayes,5,1763+,1535-1762,19
+all,Naive Bayes,5,1763+,1763+,61
+all,k-NN,5,<1318,<1318,54
+all,k-NN,5,<1318,1318-1534,10
+all,k-NN,5,<1318,1535-1762,2
+all,k-NN,5,<1318,1763+,9
+all,k-NN,5,1318-1534,<1318,31
+all,k-NN,5,1318-1534,1318-1534,16
+all,k-NN,5,1318-1534,1535-1762,8
+all,k-NN,5,1318-1534,1763+,26
+all,k-NN,5,1535-1762,<1318,13
+all,k-NN,5,1535-1762,1318-1534,11
+all,k-NN,5,1535-1762,1535-1762,19
+all,k-NN,5,1535-1762,1763+,44
+all,k-NN,5,1763+,<1318,2
+all,k-NN,5,1763+,1318-1534,5
+all,k-NN,5,1763+,1535-1762,9
+all,k-NN,5,1763+,1763+,78
+all,Decision tree,5,<1318,<1318,55
+all,Decision tree,5,<1318,1318-1534,10
+all,Decision tree,5,<1318,1535-1762,2
+all,Decision tree,5,<1318,1763+,8
+all,Decision tree,5,1318-1534,<1318,29
+all,Decision tree,5,1318-1534,1318-1534,12
+all,Decision tree,5,1318-1534,1535-1762,13
+all,Decision tree,5,1318-1534,1763+,27
+all,Decision tree,5,1535-1762,<1318,16
+all,Decision tree,5,1535-1762,1318-1534,7
+all,Decision tree,5,1535-1762,1535-1762,16
+all,Decision tree,5,1535-1762,1763+,48
+all,Decision tree,5,1763+,<1318,3
+all,Decision tree,5,1763+,1318-1534,8
+all,Decision tree,5,1763+,1535-1762,14
+all,Decision tree,5,1763+,1763+,69
+all,Naive Bayes,10,<1318,<1318,52
+all,Naive Bayes,10,<1318,1318-1534,16
+all,Naive Bayes,10,<1318,1535-1762,6
+all,Naive Bayes,10,<1318,1763+,1
+all,Naive Bayes,10,1318-1534,<1318,14
+all,Naive Bayes,10,1318-1534,1318-1534,31
+all,Naive Bayes,10,1318-1534,1535-1762,20
+all,Naive Bayes,10,1318-1534,1763+,16
+all,Naive Bayes,10,1535-1762,<1318,2
+all,Naive Bayes,10,1535-1762,1318-1534,27
+all,Naive Bayes,10,1535-1762,1535-1762,31
+all,Naive Bayes,10,1535-1762,1763+,27
+all,Naive Bayes,10,1763+,<1318,0
+all,Naive Bayes,10,1763+,1318-1534,8
+all,Naive Bayes,10,1763+,1535-1762,26
+all,Naive Bayes,10,1763+,1763+,60
+all,k-NN,10,<1318,<1318,64
+all,k-NN,10,<1318,1318-1534,3
+all,k-NN,10,<1318,1535-1762,4
+all,k-NN,10,<1318,1763+,4
+all,k-NN,10,1318-1534,<1318,25
+all,k-NN,10,1318-1534,1318-1534,15
+all,k-NN,10,1318-1534,1535-1762,8
+all,k-NN,10,1318-1534,1763+,33
+all,k-NN,10,1535-1762,<1318,9
+all,k-NN,10,1535-1762,1318-1534,12
+all,k-NN,10,1535-1762,1535-1762,15
+all,k-NN,10,1535-1762,1763+,51
+all,k-NN,10,1763+,<1318,1
+all,k-NN,10,1763+,1318-1534,3
+all,k-NN,10,1763+,1535-1762,7
+all,k-NN,10,1763+,1763+,83
+all,Decision tree,10,<1318,<1318,63
+all,Decision tree,10,<1318,1318-1534,4
+all,Decision tree,10,<1318,1535-1762,2
+all,Decision tree,10,<1318,1763+,6
+all,Decision tree,10,1318-1534,<1318,25
+all,Decision tree,10,1318-1534,1318-1534,16
+all,Decision tree,10,1318-1534,1535-1762,12
+all,Decision tree,10,1318-1534,1763+,28
+all,Decision tree,10,1535-1762,<1318,15
+all,Decision tree,10,1535-1762,1318-1534,11
+all,Decision tree,10,1535-1762,1535-1762,11
+all,Decision tree,10,1535-1762,1763+,50
+all,Decision tree,10,1763+,<1318,1
+all,Decision tree,10,1763+,1318-1534,4
+all,Decision tree,10,1763+,1535-1762,7
+all,Decision tree,10,1763+,1763+,82
+all,Naive Bayes,25,<1318,<1318,49
+all,Naive Bayes,25,<1318,1318-1534,21
+all,Naive Bayes,25,<1318,1535-1762,5
+all,Naive Bayes,25,<1318,1763+,0
+all,Naive Bayes,25,1318-1534,<1318,8
+all,Naive Bayes,25,1318-1534,1318-1534,31
+all,Naive Bayes,25,1318-1534,1535-1762,26
+all,Naive Bayes,25,1318-1534,1763+,16
+all,Naive Bayes,25,1535-1762,<1318,2
+all,Naive Bayes,25,1535-1762,1318-1534,23
+all,Naive Bayes,25,1535-1762,1535-1762,38
+all,Naive Bayes,25,1535-1762,1763+,24
+all,Naive Bayes,25,1763+,<1318,0
+all,Naive Bayes,25,1763+,1318-1534,2
+all,Naive Bayes,25,1763+,1535-1762,29
+all,Naive Bayes,25,1763+,1763+,63
+all,k-NN,25,<1318,<1318,65
+all,k-NN,25,<1318,1318-1534,5
+all,k-NN,25,<1318,1535-1762,1
+all,k-NN,25,<1318,1763+,4
+all,k-NN,25,1318-1534,<1318,26
+all,k-NN,25,1318-1534,1318-1534,8
+all,k-NN,25,1318-1534,1535-1762,11
+all,k-NN,25,1318-1534,1763+,36
+all,k-NN,25,1535-1762,<1318,8
+all,k-NN,25,1535-1762,1318-1534,12
+all,k-NN,25,1535-1762,1535-1762,14
+all,k-NN,25,1535-1762,1763+,53
+all,k-NN,25,1763+,<1318,0
+all,k-NN,25,1763+,1318-1534,0
+all,k-NN,25,1763+,1535-1762,2
+all,k-NN,25,1763+,1763+,92
+all,Decision tree,25,<1318,<1318,65
+all,Decision tree,25,<1318,1318-1534,3
+all,Decision tree,25,<1318,1535-1762,2
+all,Decision tree,25,<1318,1763+,5
+all,Decision tree,25,1318-1534,<1318,23
+all,Decision tree,25,1318-1534,1318-1534,13
+all,Decision tree,25,1318-1534,1535-1762,13
+all,Decision tree,25,1318-1534,1763+,32
+all,Decision tree,25,1535-1762,<1318,9
+all,Decision tree,25,1535-1762,1318-1534,10
+all,Decision tree,25,1535-1762,1535-1762,15
+all,Decision tree,25,1535-1762,1763+,53
+all,Decision tree,25,1763+,<1318,1
+all,Decision tree,25,1763+,1318-1534,1
+all,Decision tree,25,1763+,1535-1762,5
+all,Decision tree,25,1763+,1763+,87
+all,Naive Bayes,50,<1318,<1318,15
+all,Naive Bayes,50,<1318,1318-1534,7
+all,Naive Bayes,50,<1318,1535-1762,2
+all,Naive Bayes,50,<1318,1763+,0
+all,Naive Bayes,50,1318-1534,<1318,2
+all,Naive Bayes,50,1318-1534,1318-1534,8
+all,Naive Bayes,50,1318-1534,1535-1762,4
+all,Naive Bayes,50,1318-1534,1763+,1
+all,Naive Bayes,50,1535-1762,<1318,0
+all,Naive Bayes,50,1535-1762,1318-1534,4
+all,Naive Bayes,50,1535-1762,1535-1762,12
+all,Naive Bayes,50,1535-1762,1763+,8
+all,Naive Bayes,50,1763+,<1318,0
+all,Naive Bayes,50,1763+,1318-1534,0
+all,Naive Bayes,50,1763+,1535-1762,6
+all,Naive Bayes,50,1763+,1763+,18
+all,k-NN,50,<1318,<1318,21
+all,k-NN,50,<1318,1318-1534,2
+all,k-NN,50,<1318,1535-1762,1
+all,k-NN,50,<1318,1763+,0
+all,k-NN,50,1318-1534,<1318,4
+all,k-NN,50,1318-1534,1318-1534,2
+all,k-NN,50,1318-1534,1535-1762,2
+all,k-NN,50,1318-1534,1763+,7
+all,k-NN,50,1535-1762,<1318,0
+all,k-NN,50,1535-1762,1318-1534,3
+all,k-NN,50,1535-1762,1535-1762,1
+all,k-NN,50,1535-1762,1763+,20
+all,k-NN,50,1763+,<1318,0
+all,k-NN,50,1763+,1318-1534,0
+all,k-NN,50,1763+,1535-1762,0
+all,k-NN,50,1763+,1763+,24
+all,Decision tree,50,<1318,<1318,21
+all,Decision tree,50,<1318,1318-1534,3
+all,Decision tree,50,<1318,1535-1762,0
+all,Decision tree,50,<1318,1763+,0
+all,Decision tree,50,1318-1534,<1318,5
+all,Decision tree,50,1318-1534,1318-1534,2
+all,Decision tree,50,1318-1534,1535-1762,2
+all,Decision tree,50,1318-1534,1763+,6
+all,Decision tree,50,1535-1762,<1318,1
+all,Decision tree,50,1535-1762,1318-1534,2
+all,Decision tree,50,1535-1762,1535-1762,0
+all,Decision tree,50,1535-1762,1763+,21
+all,Decision tree,50,1763+,<1318,0
+all,Decision tree,50,1763+,1318-1534,0
+all,Decision tree,50,1763+,1535-1762,1
+all,Decision tree,50,1763+,1763+,23
+time,Naive Bayes,single,<1318,<1318,1527
+time,Naive Bayes,single,<1318,1318-1534,68
+time,Naive Bayes,single,<1318,1535-1762,989
+time,Naive Bayes,single,<1318,1763+,718
+time,Naive Bayes,single,1318-1534,<1318,1030
+time,Naive Bayes,single,1318-1534,1318-1534,52
+time,Naive Bayes,single,1318-1534,1535-1762,1211
+time,Naive Bayes,single,1318-1534,1763+,1171
+time,Naive Bayes,single,1535-1762,<1318,1043
+time,Naive Bayes,single,1535-1762,1318-1534,82
+time,Naive Bayes,single,1535-1762,1535-1762,1301
+time,Naive Bayes,single,1535-1762,1763+,1891
+time,Naive Bayes,single,1763+,<1318,817
+time,Naive Bayes,single,1763+,1318-1534,62
+time,Naive Bayes,single,1763+,1535-1762,1337
+time,Naive Bayes,single,1763+,1763+,2597
+time,k-NN,single,<1318,<1318,1623
+time,k-NN,single,<1318,1318-1534,612
+time,k-NN,single,<1318,1535-1762,417
+time,k-NN,single,<1318,1763+,650
+time,k-NN,single,1318-1534,<1318,1166
+time,k-NN,single,1318-1534,1318-1534,645
+time,k-NN,single,1318-1534,1535-1762,630
+time,k-NN,single,1318-1534,1763+,1023
+time,k-NN,single,1535-1762,<1318,1016
+time,k-NN,single,1535-1762,1318-1534,779
+time,k-NN,single,1535-1762,1535-1762,859
+time,k-NN,single,1535-1762,1763+,1663
+time,k-NN,single,1763+,<1318,802
+time,k-NN,single,1763+,1318-1534,737
+time,k-NN,single,1763+,1535-1762,904
+time,k-NN,single,1763+,1763+,2370
+time,Decision tree,single,<1318,<1318,1717
+time,Decision tree,single,<1318,1318-1534,551
+time,Decision tree,single,<1318,1535-1762,294
+time,Decision tree,single,<1318,1763+,740
+time,Decision tree,single,1318-1534,<1318,1244
+time,Decision tree,single,1318-1534,1318-1534,606
+time,Decision tree,single,1318-1534,1535-1762,462
+time,Decision tree,single,1318-1534,1763+,1152
+time,Decision tree,single,1535-1762,<1318,1163
+time,Decision tree,single,1535-1762,1318-1534,677
+time,Decision tree,single,1535-1762,1535-1762,602
+time,Decision tree,single,1535-1762,1763+,1875
+time,Decision tree,single,1763+,<1318,887
+time,Decision tree,single,1763+,1318-1534,633
+time,Decision tree,single,1763+,1535-1762,655
+time,Decision tree,single,1763+,1763+,2638
+time,Naive Bayes,1,<1318,<1318,38
+time,Naive Bayes,1,<1318,1318-1534,4
+time,Naive Bayes,1,<1318,1535-1762,18
+time,Naive Bayes,1,<1318,1763+,15
+time,Naive Bayes,1,1318-1534,<1318,29
+time,Naive Bayes,1,1318-1534,1318-1534,0
+time,Naive Bayes,1,1318-1534,1535-1762,24
+time,Naive Bayes,1,1318-1534,1763+,28
+time,Naive Bayes,1,1535-1762,<1318,22
+time,Naive Bayes,1,1535-1762,1318-1534,3
+time,Naive Bayes,1,1535-1762,1535-1762,28
+time,Naive Bayes,1,1535-1762,1763+,34
+time,Naive Bayes,1,1763+,<1318,15
+time,Naive Bayes,1,1763+,1318-1534,1
+time,Naive Bayes,1,1763+,1535-1762,28
+time,Naive Bayes,1,1763+,1763+,50
+time,k-NN,1,<1318,<1318,40
+time,k-NN,1,<1318,1318-1534,15
+time,k-NN,1,<1318,1535-1762,6
+time,k-NN,1,<1318,1763+,14
+time,k-NN,1,1318-1534,<1318,28
+time,k-NN,1,1318-1534,1318-1534,20
+time,k-NN,1,1318-1534,1535-1762,15
+time,k-NN,1,1318-1534,1763+,18
+time,k-NN,1,1535-1762,<1318,25
+time,k-NN,1,1535-1762,1318-1534,11
+time,k-NN,1,1535-1762,1535-1762,12
+time,k-NN,1,1535-1762,1763+,39
+time,k-NN,1,1763+,<1318,14
+time,k-NN,1,1763+,1318-1534,14
+time,k-NN,1,1763+,1535-1762,19
+time,k-NN,1,1763+,1763+,47
+time,Decision tree,1,<1318,<1318,45
+time,Decision tree,1,<1318,1318-1534,10
+time,Decision tree,1,<1318,1535-1762,6
+time,Decision tree,1,<1318,1763+,14
+time,Decision tree,1,1318-1534,<1318,36
+time,Decision tree,1,1318-1534,1318-1534,16
+time,Decision tree,1,1318-1534,1535-1762,6
+time,Decision tree,1,1318-1534,1763+,23
+time,Decision tree,1,1535-1762,<1318,24
+time,Decision tree,1,1535-1762,1318-1534,13
+time,Decision tree,1,1535-1762,1535-1762,14
+time,Decision tree,1,1535-1762,1763+,36
+time,Decision tree,1,1763+,<1318,15
+time,Decision tree,1,1763+,1318-1534,11
+time,Decision tree,1,1763+,1535-1762,12
+time,Decision tree,1,1763+,1763+,56
+time,Naive Bayes,5,<1318,<1318,44
+time,Naive Bayes,5,<1318,1318-1534,3
+time,Naive Bayes,5,<1318,1535-1762,23
+time,Naive Bayes,5,<1318,1763+,5
+time,Naive Bayes,5,1318-1534,<1318,24
+time,Naive Bayes,5,1318-1534,1318-1534,10
+time,Naive Bayes,5,1318-1534,1535-1762,32
+time,Naive Bayes,5,1318-1534,1763+,15
+time,Naive Bayes,5,1535-1762,<1318,14
+time,Naive Bayes,5,1535-1762,1318-1534,8
+time,Naive Bayes,5,1535-1762,1535-1762,38
+time,Naive Bayes,5,1535-1762,1763+,27
+time,Naive Bayes,5,1763+,<1318,12
+time,Naive Bayes,5,1763+,1318-1534,4
+time,Naive Bayes,5,1763+,1535-1762,28
+time,Naive Bayes,5,1763+,1763+,50
+time,k-NN,5,<1318,<1318,51
+time,k-NN,5,<1318,1318-1534,13
+time,k-NN,5,<1318,1535-1762,4
+time,k-NN,5,<1318,1763+,7
+time,k-NN,5,1318-1534,<1318,28
+time,k-NN,5,1318-1534,1318-1534,15
+time,k-NN,5,1318-1534,1535-1762,12
+time,k-NN,5,1318-1534,1763+,26
+time,k-NN,5,1535-1762,<1318,17
+time,k-NN,5,1535-1762,1318-1534,8
+time,k-NN,5,1535-1762,1535-1762,12
+time,k-NN,5,1535-1762,1763+,50
+time,k-NN,5,1763+,<1318,9
+time,k-NN,5,1763+,1318-1534,7
+time,k-NN,5,1763+,1535-1762,12
+time,k-NN,5,1763+,1763+,66
+time,Decision tree,5,<1318,<1318,54
+time,Decision tree,5,<1318,1318-1534,9
+time,Decision tree,5,<1318,1535-1762,6
+time,Decision tree,5,<1318,1763+,6
+time,Decision tree,5,1318-1534,<1318,29
+time,Decision tree,5,1318-1534,1318-1534,12
+time,Decision tree,5,1318-1534,1535-1762,14
+time,Decision tree,5,1318-1534,1763+,26
+time,Decision tree,5,1535-1762,<1318,15
+time,Decision tree,5,1535-1762,1318-1534,18
+time,Decision tree,5,1535-1762,1535-1762,14
+time,Decision tree,5,1535-1762,1763+,40
+time,Decision tree,5,1763+,<1318,6
+time,Decision tree,5,1763+,1318-1534,3
+time,Decision tree,5,1763+,1535-1762,7
+time,Decision tree,5,1763+,1763+,78
+time,Naive Bayes,10,<1318,<1318,47
+time,Naive Bayes,10,<1318,1318-1534,6
+time,Naive Bayes,10,<1318,1535-1762,20
+time,Naive Bayes,10,<1318,1763+,2
+time,Naive Bayes,10,1318-1534,<1318,21
+time,Naive Bayes,10,1318-1534,1318-1534,10
+time,Naive Bayes,10,1318-1534,1535-1762,37
+time,Naive Bayes,10,1318-1534,1763+,13
+time,Naive Bayes,10,1535-1762,<1318,13
+time,Naive Bayes,10,1535-1762,1318-1534,8
+time,Naive Bayes,10,1535-1762,1535-1762,44
+time,Naive Bayes,10,1535-1762,1763+,22
+time,Naive Bayes,10,1763+,<1318,7
+time,Naive Bayes,10,1763+,1318-1534,5
+time,Naive Bayes,10,1763+,1535-1762,30
+time,Naive Bayes,10,1763+,1763+,52
+time,k-NN,10,<1318,<1318,54
+time,k-NN,10,<1318,1318-1534,13
+time,k-NN,10,<1318,1535-1762,5
+time,k-NN,10,<1318,1763+,3
+time,k-NN,10,1318-1534,<1318,31
+time,k-NN,10,1318-1534,1318-1534,15
+time,k-NN,10,1318-1534,1535-1762,7
+time,k-NN,10,1318-1534,1763+,28
+time,k-NN,10,1535-1762,<1318,17
+time,k-NN,10,1535-1762,1318-1534,6
+time,k-NN,10,1535-1762,1535-1762,14
+time,k-NN,10,1535-1762,1763+,50
+time,k-NN,10,1763+,<1318,2
+time,k-NN,10,1763+,1318-1534,8
+time,k-NN,10,1763+,1535-1762,10
+time,k-NN,10,1763+,1763+,74
+time,Decision tree,10,<1318,<1318,59
+time,Decision tree,10,<1318,1318-1534,6
+time,Decision tree,10,<1318,1535-1762,6
+time,Decision tree,10,<1318,1763+,4
+time,Decision tree,10,1318-1534,<1318,31
+time,Decision tree,10,1318-1534,1318-1534,11
+time,Decision tree,10,1318-1534,1535-1762,11
+time,Decision tree,10,1318-1534,1763+,28
+time,Decision tree,10,1535-1762,<1318,13
+time,Decision tree,10,1535-1762,1318-1534,11
+time,Decision tree,10,1535-1762,1535-1762,15
+time,Decision tree,10,1535-1762,1763+,48
+time,Decision tree,10,1763+,<1318,6
+time,Decision tree,10,1763+,1318-1534,5
+time,Decision tree,10,1763+,1535-1762,8
+time,Decision tree,10,1763+,1763+,75
+time,Naive Bayes,25,<1318,<1318,42
+time,Naive Bayes,25,<1318,1318-1534,12
+time,Naive Bayes,25,<1318,1535-1762,20
+time,Naive Bayes,25,<1318,1763+,1
+time,Naive Bayes,25,1318-1534,<1318,18
+time,Naive Bayes,25,1318-1534,1318-1534,10
+time,Naive Bayes,25,1318-1534,1535-1762,39
+time,Naive Bayes,25,1318-1534,1763+,14
+time,Naive Bayes,25,1535-1762,<1318,6
+time,Naive Bayes,25,1535-1762,1318-1534,11
+time,Naive Bayes,25,1535-1762,1535-1762,52
+time,Naive Bayes,25,1535-1762,1763+,18
+time,Naive Bayes,25,1763+,<1318,4
+time,Naive Bayes,25,1763+,1318-1534,6
+time,Naive Bayes,25,1763+,1535-1762,36
+time,Naive Bayes,25,1763+,1763+,48
+time,k-NN,25,<1318,<1318,58
+time,k-NN,25,<1318,1318-1534,5
+time,k-NN,25,<1318,1535-1762,7
+time,k-NN,25,<1318,1763+,5
+time,k-NN,25,1318-1534,<1318,30
+time,k-NN,25,1318-1534,1318-1534,5
+time,k-NN,25,1318-1534,1535-1762,9
+time,k-NN,25,1318-1534,1763+,37
+time,k-NN,25,1535-1762,<1318,11
+time,k-NN,25,1535-1762,1318-1534,3
+time,k-NN,25,1535-1762,1535-1762,7
+time,k-NN,25,1535-1762,1763+,66
+time,k-NN,25,1763+,<1318,3
+time,k-NN,25,1763+,1318-1534,1
+time,k-NN,25,1763+,1535-1762,3
+time,k-NN,25,1763+,1763+,87
+time,Decision tree,25,<1318,<1318,58
+time,Decision tree,25,<1318,1318-1534,7
+time,Decision tree,25,<1318,1535-1762,7
+time,Decision tree,25,<1318,1763+,3
+time,Decision tree,25,1318-1534,<1318,26
+time,Decision tree,25,1318-1534,1318-1534,12
+time,Decision tree,25,1318-1534,1535-1762,11
+time,Decision tree,25,1318-1534,1763+,32
+time,Decision tree,25,1535-1762,<1318,12
+time,Decision tree,25,1535-1762,1318-1534,7
+time,Decision tree,25,1535-1762,1535-1762,11
+time,Decision tree,25,1535-1762,1763+,57
+time,Decision tree,25,1763+,<1318,3
+time,Decision tree,25,1763+,1318-1534,0
+time,Decision tree,25,1763+,1535-1762,3
+time,Decision tree,25,1763+,1763+,88
+time,Naive Bayes,50,<1318,<1318,13
+time,Naive Bayes,50,<1318,1318-1534,5
+time,Naive Bayes,50,<1318,1535-1762,5
+time,Naive Bayes,50,<1318,1763+,1
+time,Naive Bayes,50,1318-1534,<1318,4
+time,Naive Bayes,50,1318-1534,1318-1534,3
+time,Naive Bayes,50,1318-1534,1535-1762,6
+time,Naive Bayes,50,1318-1534,1763+,2
+time,Naive Bayes,50,1535-1762,<1318,1
+time,Naive Bayes,50,1535-1762,1318-1534,0
+time,Naive Bayes,50,1535-1762,1535-1762,12
+time,Naive Bayes,50,1535-1762,1763+,11
+time,Naive Bayes,50,1763+,<1318,0
+time,Naive Bayes,50,1763+,1318-1534,1
+time,Naive Bayes,50,1763+,1535-1762,6
+time,Naive Bayes,50,1763+,1763+,17
+time,k-NN,50,<1318,<1318,19
+time,k-NN,50,<1318,1318-1534,2
+time,k-NN,50,<1318,1535-1762,1
+time,k-NN,50,<1318,1763+,2
+time,k-NN,50,1318-1534,<1318,7
+time,k-NN,50,1318-1534,1318-1534,1
+time,k-NN,50,1318-1534,1535-1762,1
+time,k-NN,50,1318-1534,1763+,6
+time,k-NN,50,1535-1762,<1318,1
+time,k-NN,50,1535-1762,1318-1534,0
+time,k-NN,50,1535-1762,1535-1762,2
+time,k-NN,50,1535-1762,1763+,21
+time,k-NN,50,1763+,<1318,0
+time,k-NN,50,1763+,1318-1534,0
+time,k-NN,50,1763+,1535-1762,0
+time,k-NN,50,1763+,1763+,24
+time,Decision tree,50,<1318,<1318,21
+time,Decision tree,50,<1318,1318-1534,1
+time,Decision tree,50,<1318,1535-1762,1
+time,Decision tree,50,<1318,1763+,1
+time,Decision tree,50,1318-1534,<1318,7
+time,Decision tree,50,1318-1534,1318-1534,0
+time,Decision tree,50,1318-1534,1535-1762,1
+time,Decision tree,50,1318-1534,1763+,7
+time,Decision tree,50,1535-1762,<1318,2
+time,Decision tree,50,1535-1762,1318-1534,1
+time,Decision tree,50,1535-1762,1535-1762,3
+time,Decision tree,50,1535-1762,1763+,18
+time,Decision tree,50,1763+,<1318,0
+time,Decision tree,50,1763+,1318-1534,0
+time,Decision tree,50,1763+,1535-1762,0
+time,Decision tree,50,1763+,1763+,24
+quality,Naive Bayes,single,<1318,<1318,1120
+quality,Naive Bayes,single,<1318,1318-1534,458
+quality,Naive Bayes,single,<1318,1535-1762,161
+quality,Naive Bayes,single,<1318,1763+,1563
+quality,Naive Bayes,single,1318-1534,<1318,706
+quality,Naive Bayes,single,1318-1534,1318-1534,462
+quality,Naive Bayes,single,1318-1534,1535-1762,182
+quality,Naive Bayes,single,1318-1534,1763+,2114
+quality,Naive Bayes,single,1535-1762,<1318,705
+quality,Naive Bayes,single,1535-1762,1318-1534,468
+quality,Naive Bayes,single,1535-1762,1535-1762,205
+quality,Naive Bayes,single,1535-1762,1763+,2939
+quality,Naive Bayes,single,1763+,<1318,459
+quality,Naive Bayes,single,1763+,1318-1534,419
+quality,Naive Bayes,single,1763+,1535-1762,164
+quality,Naive Bayes,single,1763+,1763+,3771
+quality,k-NN,single,<1318,<1318,1348
+quality,k-NN,single,<1318,1318-1534,583
+quality,k-NN,single,<1318,1535-1762,429
+quality,k-NN,single,<1318,1763+,942
+quality,k-NN,single,1318-1534,<1318,984
+quality,k-NN,single,1318-1534,1318-1534,620
+quality,k-NN,single,1318-1534,1535-1762,531
+quality,k-NN,single,1318-1534,1763+,1329
+quality,k-NN,single,1535-1762,<1318,941
+quality,k-NN,single,1535-1762,1318-1534,716
+quality,k-NN,single,1535-1762,1535-1762,697
+quality,k-NN,single,1535-1762,1763+,1963
+quality,k-NN,single,1763+,<1318,668
+quality,k-NN,single,1763+,1318-1534,669
+quality,k-NN,single,1763+,1535-1762,749
+quality,k-NN,single,1763+,1763+,2727
+quality,Decision tree,single,<1318,<1318,1304
+quality,Decision tree,single,<1318,1318-1534,611
+quality,Decision tree,single,<1318,1535-1762,381
+quality,Decision tree,single,<1318,1763+,1006
+quality,Decision tree,single,1318-1534,<1318,932
+quality,Decision tree,single,1318-1534,1318-1534,649
+quality,Decision tree,single,1318-1534,1535-1762,475
+quality,Decision tree,single,1318-1534,1763+,1408
+quality,Decision tree,single,1535-1762,<1318,862
+quality,Decision tree,single,1535-1762,1318-1534,765
+quality,Decision tree,single,1535-1762,1535-1762,609
+quality,Decision tree,single,1535-1762,1763+,2081
+quality,Decision tree,single,1763+,<1318,640
+quality,Decision tree,single,1763+,1318-1534,690
+quality,Decision tree,single,1763+,1535-1762,612
+quality,Decision tree,single,1763+,1763+,2871
+quality,Naive Bayes,1,<1318,<1318,32
+quality,Naive Bayes,1,<1318,1318-1534,8
+quality,Naive Bayes,1,<1318,1535-1762,2
+quality,Naive Bayes,1,<1318,1763+,33
+quality,Naive Bayes,1,1318-1534,<1318,20
+quality,Naive Bayes,1,1318-1534,1318-1534,6
+quality,Naive Bayes,1,1318-1534,1535-1762,6
+quality,Naive Bayes,1,1318-1534,1763+,49
+quality,Naive Bayes,1,1535-1762,<1318,20
+quality,Naive Bayes,1,1535-1762,1318-1534,10
+quality,Naive Bayes,1,1535-1762,1535-1762,2
+quality,Naive Bayes,1,1535-1762,1763+,55
+quality,Naive Bayes,1,1763+,<1318,9
+quality,Naive Bayes,1,1763+,1318-1534,6
+quality,Naive Bayes,1,1763+,1535-1762,3
+quality,Naive Bayes,1,1763+,1763+,76
+quality,k-NN,1,<1318,<1318,38
+quality,k-NN,1,<1318,1318-1534,12
+quality,k-NN,1,<1318,1535-1762,7
+quality,k-NN,1,<1318,1763+,18
+quality,k-NN,1,1318-1534,<1318,25
+quality,k-NN,1,1318-1534,1318-1534,14
+quality,k-NN,1,1318-1534,1535-1762,13
+quality,k-NN,1,1318-1534,1763+,29
+quality,k-NN,1,1535-1762,<1318,19
+quality,k-NN,1,1535-1762,1318-1534,10
+quality,k-NN,1,1535-1762,1535-1762,18
+quality,k-NN,1,1535-1762,1763+,40
+quality,k-NN,1,1763+,<1318,24
+quality,k-NN,1,1763+,1318-1534,7
+quality,k-NN,1,1763+,1535-1762,11
+quality,k-NN,1,1763+,1763+,52
+quality,Decision tree,1,<1318,<1318,32
+quality,Decision tree,1,<1318,1318-1534,13
+quality,Decision tree,1,<1318,1535-1762,7
+quality,Decision tree,1,<1318,1763+,23
+quality,Decision tree,1,1318-1534,<1318,21
+quality,Decision tree,1,1318-1534,1318-1534,19
+quality,Decision tree,1,1318-1534,1535-1762,14
+quality,Decision tree,1,1318-1534,1763+,27
+quality,Decision tree,1,1535-1762,<1318,19
+quality,Decision tree,1,1535-1762,1318-1534,13
+quality,Decision tree,1,1535-1762,1535-1762,14
+quality,Decision tree,1,1535-1762,1763+,41
+quality,Decision tree,1,1763+,<1318,16
+quality,Decision tree,1,1763+,1318-1534,13
+quality,Decision tree,1,1763+,1535-1762,12
+quality,Decision tree,1,1763+,1763+,53
+quality,Naive Bayes,5,<1318,<1318,38
+quality,Naive Bayes,5,<1318,1318-1534,16
+quality,Naive Bayes,5,<1318,1535-1762,10
+quality,Naive Bayes,5,<1318,1763+,11
+quality,Naive Bayes,5,1318-1534,<1318,20
+quality,Naive Bayes,5,1318-1534,1318-1534,17
+quality,Naive Bayes,5,1318-1534,1535-1762,16
+quality,Naive Bayes,5,1318-1534,1763+,28
+quality,Naive Bayes,5,1535-1762,<1318,15
+quality,Naive Bayes,5,1535-1762,1318-1534,11
+quality,Naive Bayes,5,1535-1762,1535-1762,19
+quality,Naive Bayes,5,1535-1762,1763+,42
+quality,Naive Bayes,5,1763+,<1318,6
+quality,Naive Bayes,5,1763+,1318-1534,10
+quality,Naive Bayes,5,1763+,1535-1762,15
+quality,Naive Bayes,5,1763+,1763+,63
+quality,k-NN,5,<1318,<1318,48
+quality,k-NN,5,<1318,1318-1534,9
+quality,k-NN,5,<1318,1535-1762,4
+quality,k-NN,5,<1318,1763+,14
+quality,k-NN,5,1318-1534,<1318,21
+quality,k-NN,5,1318-1534,1318-1534,15
+quality,k-NN,5,1318-1534,1535-1762,11
+quality,k-NN,5,1318-1534,1763+,34
+quality,k-NN,5,1535-1762,<1318,16
+quality,k-NN,5,1535-1762,1318-1534,6
+quality,k-NN,5,1535-1762,1535-1762,15
+quality,k-NN,5,1535-1762,1763+,50
+quality,k-NN,5,1763+,<1318,8
+quality,k-NN,5,1763+,1318-1534,4
+quality,k-NN,5,1763+,1535-1762,10
+quality,k-NN,5,1763+,1763+,72
+quality,Decision tree,5,<1318,<1318,41
+quality,Decision tree,5,<1318,1318-1534,16
+quality,Decision tree,5,<1318,1535-1762,5
+quality,Decision tree,5,<1318,1763+,13
+quality,Decision tree,5,1318-1534,<1318,22
+quality,Decision tree,5,1318-1534,1318-1534,19
+quality,Decision tree,5,1318-1534,1535-1762,10
+quality,Decision tree,5,1318-1534,1763+,30
+quality,Decision tree,5,1535-1762,<1318,19
+quality,Decision tree,5,1535-1762,1318-1534,10
+quality,Decision tree,5,1535-1762,1535-1762,15
+quality,Decision tree,5,1535-1762,1763+,43
+quality,Decision tree,5,1763+,<1318,11
+quality,Decision tree,5,1763+,1318-1534,6
+quality,Decision tree,5,1763+,1535-1762,9
+quality,Decision tree,5,1763+,1763+,68
+quality,Naive Bayes,10,<1318,<1318,45
+quality,Naive Bayes,10,<1318,1318-1534,21
+quality,Naive Bayes,10,<1318,1535-1762,6
+quality,Naive Bayes,10,<1318,1763+,3
+quality,Naive Bayes,10,1318-1534,<1318,21
+quality,Naive Bayes,10,1318-1534,1318-1534,22
+quality,Naive Bayes,10,1318-1534,1535-1762,10
+quality,Naive Bayes,10,1318-1534,1763+,28
+quality,Naive Bayes,10,1535-1762,<1318,6
+quality,Naive Bayes,10,1535-1762,1318-1534,25
+quality,Naive Bayes,10,1535-1762,1535-1762,18
+quality,Naive Bayes,10,1535-1762,1763+,38
+quality,Naive Bayes,10,1763+,<1318,0
+quality,Naive Bayes,10,1763+,1318-1534,18
+quality,Naive Bayes,10,1763+,1535-1762,14
+quality,Naive Bayes,10,1763+,1763+,62
+quality,k-NN,10,<1318,<1318,53
+quality,k-NN,10,<1318,1318-1534,9
+quality,k-NN,10,<1318,1535-1762,2
+quality,k-NN,10,<1318,1763+,11
+quality,k-NN,10,1318-1534,<1318,26
+quality,k-NN,10,1318-1534,1318-1534,10
+quality,k-NN,10,1318-1534,1535-1762,4
+quality,k-NN,10,1318-1534,1763+,41
+quality,k-NN,10,1535-1762,<1318,16
+quality,k-NN,10,1535-1762,1318-1534,5
+quality,k-NN,10,1535-1762,1535-1762,10
+quality,k-NN,10,1535-1762,1763+,56
+quality,k-NN,10,1763+,<1318,7
+quality,k-NN,10,1763+,1318-1534,4
+quality,k-NN,10,1763+,1535-1762,5
+quality,k-NN,10,1763+,1763+,78
+quality,Decision tree,10,<1318,<1318,58
+quality,Decision tree,10,<1318,1318-1534,7
+quality,Decision tree,10,<1318,1535-1762,1
+quality,Decision tree,10,<1318,1763+,9
+quality,Decision tree,10,1318-1534,<1318,23
+quality,Decision tree,10,1318-1534,1318-1534,18
+quality,Decision tree,10,1318-1534,1535-1762,7
+quality,Decision tree,10,1318-1534,1763+,33
+quality,Decision tree,10,1535-1762,<1318,16
+quality,Decision tree,10,1535-1762,1318-1534,6
+quality,Decision tree,10,1535-1762,1535-1762,10
+quality,Decision tree,10,1535-1762,1763+,55
+quality,Decision tree,10,1763+,<1318,5
+quality,Decision tree,10,1763+,1318-1534,6
+quality,Decision tree,10,1763+,1535-1762,3
+quality,Decision tree,10,1763+,1763+,80
+quality,Naive Bayes,25,<1318,<1318,48
+quality,Naive Bayes,25,<1318,1318-1534,19
+quality,Naive Bayes,25,<1318,1535-1762,5
+quality,Naive Bayes,25,<1318,1763+,3
+quality,Naive Bayes,25,1318-1534,<1318,14
+quality,Naive Bayes,25,1318-1534,1318-1534,34
+quality,Naive Bayes,25,1318-1534,1535-1762,14
+quality,Naive Bayes,25,1318-1534,1763+,19
+quality,Naive Bayes,25,1535-1762,<1318,4
+quality,Naive Bayes,25,1535-1762,1318-1534,27
+quality,Naive Bayes,25,1535-1762,1535-1762,29
+quality,Naive Bayes,25,1535-1762,1763+,27
+quality,Naive Bayes,25,1763+,<1318,0
+quality,Naive Bayes,25,1763+,1318-1534,4
+quality,Naive Bayes,25,1763+,1535-1762,25
+quality,Naive Bayes,25,1763+,1763+,65
+quality,k-NN,25,<1318,<1318,60
+quality,k-NN,25,<1318,1318-1534,6
+quality,k-NN,25,<1318,1535-1762,0
+quality,k-NN,25,<1318,1763+,9
+quality,k-NN,25,1318-1534,<1318,30
+quality,k-NN,25,1318-1534,1318-1534,7
+quality,k-NN,25,1318-1534,1535-1762,4
+quality,k-NN,25,1318-1534,1763+,40
+quality,k-NN,25,1535-1762,<1318,11
+quality,k-NN,25,1535-1762,1318-1534,9
+quality,k-NN,25,1535-1762,1535-1762,4
+quality,k-NN,25,1535-1762,1763+,63
+quality,k-NN,25,1763+,<1318,0
+quality,k-NN,25,1763+,1318-1534,3
+quality,k-NN,25,1763+,1535-1762,0
+quality,k-NN,25,1763+,1763+,91
+quality,Decision tree,25,<1318,<1318,61
+quality,Decision tree,25,<1318,1318-1534,6
+quality,Decision tree,25,<1318,1535-1762,0
+quality,Decision tree,25,<1318,1763+,8
+quality,Decision tree,25,1318-1534,<1318,27
+quality,Decision tree,25,1318-1534,1318-1534,15
+quality,Decision tree,25,1318-1534,1535-1762,3
+quality,Decision tree,25,1318-1534,1763+,36
+quality,Decision tree,25,1535-1762,<1318,14
+quality,Decision tree,25,1535-1762,1318-1534,6
+quality,Decision tree,25,1535-1762,1535-1762,6
+quality,Decision tree,25,1535-1762,1763+,61
+quality,Decision tree,25,1763+,<1318,1
+quality,Decision tree,25,1763+,1318-1534,1
+quality,Decision tree,25,1763+,1535-1762,4
+quality,Decision tree,25,1763+,1763+,88
+quality,Naive Bayes,50,<1318,<1318,12
+quality,Naive Bayes,50,<1318,1318-1534,11
+quality,Naive Bayes,50,<1318,1535-1762,0
+quality,Naive Bayes,50,<1318,1763+,1
+quality,Naive Bayes,50,1318-1534,<1318,3
+quality,Naive Bayes,50,1318-1534,1318-1534,6
+quality,Naive Bayes,50,1318-1534,1535-1762,4
+quality,Naive Bayes,50,1318-1534,1763+,2
+quality,Naive Bayes,50,1535-1762,<1318,1
+quality,Naive Bayes,50,1535-1762,1318-1534,7
+quality,Naive Bayes,50,1535-1762,1535-1762,10
+quality,Naive Bayes,50,1535-1762,1763+,6
+quality,Naive Bayes,50,1763+,<1318,0
+quality,Naive Bayes,50,1763+,1318-1534,2
+quality,Naive Bayes,50,1763+,1535-1762,2
+quality,Naive Bayes,50,1763+,1763+,20
+quality,k-NN,50,<1318,<1318,17
+quality,k-NN,50,<1318,1318-1534,2
+quality,k-NN,50,<1318,1535-1762,0
+quality,k-NN,50,<1318,1763+,5
+quality,k-NN,50,1318-1534,<1318,5
+quality,k-NN,50,1318-1534,1318-1534,1
+quality,k-NN,50,1318-1534,1535-1762,1
+quality,k-NN,50,1318-1534,1763+,8
+quality,k-NN,50,1535-1762,<1318,3
+quality,k-NN,50,1535-1762,1318-1534,0
+quality,k-NN,50,1535-1762,1535-1762,1
+quality,k-NN,50,1535-1762,1763+,20
+quality,k-NN,50,1763+,<1318,0
+quality,k-NN,50,1763+,1318-1534,0
+quality,k-NN,50,1763+,1535-1762,0
+quality,k-NN,50,1763+,1763+,24
+quality,Decision tree,50,<1318,<1318,18
+quality,Decision tree,50,<1318,1318-1534,3
+quality,Decision tree,50,<1318,1535-1762,0
+quality,Decision tree,50,<1318,1763+,3
+quality,Decision tree,50,1318-1534,<1318,5
+quality,Decision tree,50,1318-1534,1318-1534,3
+quality,Decision tree,50,1318-1534,1535-1762,0
+quality,Decision tree,50,1318-1534,1763+,7
+quality,Decision tree,50,1535-1762,<1318,4
+quality,Decision tree,50,1535-1762,1318-1534,1
+quality,Decision tree,50,1535-1762,1535-1762,0
+quality,Decision tree,50,1535-1762,1763+,19
+quality,Decision tree,50,1763+,<1318,0
+quality,Decision tree,50,1763+,1318-1534,0
+quality,Decision tree,50,1763+,1535-1762,0
+quality,Decision tree,50,1763+,1763+,24

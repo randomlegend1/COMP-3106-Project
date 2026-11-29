@@ -1,0 +1,58 @@
+feature_set,model,setting,value,cv_macro_f1
+all,k-NN,k,1,0.3005746676615091
+all,k-NN,k,5,0.3194919249339272
+all,k-NN,k,11,0.3319341844531989
+all,k-NN,k,25,0.34283069342324357
+all,k-NN,k,51,0.34973110359052806
+all,k-NN,k,101,0.34535192411338184
+all,k-NN,k,201,0.3417406235610083
+all,k-NN,k,401,0.33502216853979994
+all,Decision tree,max_depth,2,0.293012195057521
+all,Decision tree,max_depth,3,0.2993633259782961
+all,Decision tree,max_depth,4,0.30440541376650654
+all,Decision tree,max_depth,5,0.31265237664708223
+all,Decision tree,max_depth,6,0.3152547246865298
+all,Decision tree,max_depth,8,0.32591866732271046
+all,Decision tree,max_depth,10,0.3339925238815554
+all,Decision tree,max_depth,12,0.3370416454661712
+all,Decision tree,max_depth,15,0.3364484310424175
+all,Decision tree,max_depth,20,0.3331074044152224
+all,Decision tree,max_depth,25,0.3330012133044512
+time,k-NN,k,1,0.29116878890179304
+time,k-NN,k,5,0.3086827327116747
+time,k-NN,k,11,0.3213381112287868
+time,k-NN,k,25,0.3303324383550489
+time,k-NN,k,51,0.3280843973831623
+time,k-NN,k,101,0.323830023785218
+time,k-NN,k,201,0.3176435676730621
+time,k-NN,k,401,0.30875863052825825
+time,Decision tree,max_depth,2,0.27619604775021134
+time,Decision tree,max_depth,3,0.27624888089114646
+time,Decision tree,max_depth,4,0.2909571271919922
+time,Decision tree,max_depth,5,0.3073973410946553
+time,Decision tree,max_depth,6,0.2972041184978974
+time,Decision tree,max_depth,8,0.3155888852275494
+time,Decision tree,max_depth,10,0.32033225793041675
+time,Decision tree,max_depth,12,0.3262444089726408
+time,Decision tree,max_depth,15,0.3234965822199256
+time,Decision tree,max_depth,20,0.32291037680174056
+time,Decision tree,max_depth,25,0.32232378148371305
+quality,k-NN,k,1,0.27461475636559635
+quality,k-NN,k,5,0.2862353140691639
+quality,k-NN,k,11,0.29421885638636747
+quality,k-NN,k,25,0.307722948423742
+quality,k-NN,k,51,0.3107179520259957
+quality,k-NN,k,101,0.30719229008056936
+quality,k-NN,k,201,0.30265586373287884
+quality,k-NN,k,401,0.29603421074811864
+quality,Decision tree,max_depth,2,0.2383121106989921
+quality,Decision tree,max_depth,3,0.2697408156979127
+quality,Decision tree,max_depth,4,0.28633814082578907
+quality,Decision tree,max_depth,5,0.29224352854524094
+quality,Decision tree,max_depth,6,0.2911907702850438
+quality,Decision tree,max_depth,8,0.29666651400140953
+quality,Decision tree,max_depth,10,0.29621553912292403
+quality,Decision tree,max_depth,12,0.300325580738387
+quality,Decision tree,max_depth,15,0.3052623462039366
+quality,Decision tree,max_depth,20,0.30453799266956905
+quality,Decision tree,max_depth,25,0.305148952487594

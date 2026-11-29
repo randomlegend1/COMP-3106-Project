@@ -1,0 +1,27 @@
+{
+  "features": [
+    "avg_sec_per_move",
+    "clock_used",
+    "close_vs_decided_time",
+    "time_at_first_blunder",
+    "avg_cp_loss",
+    "num_blunders"
+  ],
+  "min_games": 25,
+  "seed": 42,
+  "bracket_cutoffs": [
+    1318,
+    1535,
+    1763
+  ],
+  "bracket_names": [
+    "<1318",
+    "1318-1534",
+    "1535-1762",
+    "1763+"
+  ],
+  "train_players": 1348,
+  "test_players": 337,
+  "games_needed": 50,
+  "compared_with_n": 50
+}
