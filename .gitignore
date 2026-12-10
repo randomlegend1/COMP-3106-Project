@@ -10,3 +10,6 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# demo downloads and charts (src/demo.py)
+demo_cache/
