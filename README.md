@@ -101,6 +101,59 @@ It saves these to `results/`:
 
 `plots.py` then makes `accuracy_vs_games.png`, `confidence_vs_games.png`, `feature_comparison.png`, `confusion_matrices.png` and `tuning.png`.
 
+## 5. Random split, error analysis and the demo (week 4)
+
+All three use the same settings as week 3 (`seed = 42`, cut-offs 1318, 1535 and 1763, `k = 51`, `max_depth = 12`, all six features). The settings are at the top of `main()` in each file. Run `experiments.py` first, because the first two read its results.
+
+### Random split vs split by player
+
+```bash
+python src/random_split.py
+```
+
+Splits the **games** 80/20 at random instead of by player, so almost every test game comes from a player who also has games in training. It trains every model the same way as week 3 and compares the single-game scores with the split by player. It also runs Naive Bayes with both splits for 10 seeds, to check if the difference is bigger than the normal seed-to-seed noise. Takes about 10 seconds.
+
+| File | What's in it |
+|---|---|
+| `random_vs_player_split.csv` | accuracy, macro F1 and off-by-one accuracy for every model with both splits |
+| `random_vs_player_split_seeds.csv` | Naive Bayes accuracy with both splits for seeds 0 to 9 |
+| `random_vs_player_split.png` | bar chart of the two splits for each model |
+
+### Error analysis
+
+```bash
+python src/error_analysis.py
+```
+
+Uses the split by player. Takes about 10 seconds. It prints and saves:
+
+1. **Calibration:** when a model is 90% sure, is it right 90% of the time? Each test player's first 1, 5, 10 and 25 games are combined, and players are grouped by how sure the model is.
+2. **Distance from the cut-offs:** Naive Bayes accuracy after 25 games, grouped by how far the player's rating is from the nearest cut-off.
+3. **How far off the mistakes are:** one bracket off vs two or more.
+4. **Which features matter:** Naive Bayes trained and tested without one feature at a time.
+5. **A fix for Naive Bayes being too sure:** the games' log-likelihoods are divided by a number `T` before adding the prior, so each game counts for less. `T` is picked with 5-fold cross-validation on the training players. It shows up as "Naive Bayes (fixed)" in the calibration results.
+
+| File | What's in it |
+|---|---|
+| `calibration.csv` | players, average confidence and accuracy in each confidence bin, for each model and number of games |
+| `calibration.png` | confidence vs accuracy after 25 games (on the dashed line = confidence matches accuracy) |
+| `error_by_distance.csv` | accuracy and off-by-one accuracy by distance from the nearest cut-off |
+| `drop_one_feature.csv` | Naive Bayes accuracy without each feature, after 1 game and after 25 games |
+
+### Demo
+
+```bash
+python src/demo.py
+```
+
+It asks for a Lichess username, downloads up to 300 of their analysed blitz games from the Lichess API, and keeps their 5+0 games with the same checks as `build_dataset.py`. Then it trains Naive Bayes on every player in `data/features.csv` (leaving out the demo player if they're in it). It combines their most recent 50 games one at a time, oldest first, and prints the bracket probabilities after each game. At the end it prints the final guess next to the player's actual median rating.
+
+It saves the downloaded games to `demo_cache/USERNAME.pgn` and the chart to `demo_cache/USERNAME.png`. `demo_cache/` is in `.gitignore`.
+
+- **No internet:** set `pgn_file = "demo_cache/USERNAME.pgn"` at the top of `main()` to use a saved download instead.
+- **Not enough games:** most players on Lichess now play 3+0, 3+2 or 5+3 instead of 5+0, and only some games are analysed, so many usernames don't have enough. These worked when we tested: `jokke274` (around 1300), `samom` (around 1400) and `ivan_vodka` (around 2100).
+- The demo only uses games Lichess has already analysed. It doesn't run Stockfish on the others.
+
 ## Testing without real data
 
 `tools/make_fake_pgn.py` makes a fake Lichess-style file with random games. It also adds games our filters should throw out, to check they work. **The results from fake data mean nothing.** It's only for checking the code runs.
@@ -113,7 +166,9 @@ python src/evaluate.py
 
 Before the last command, set `features_csv = "data/fake_features.csv"` and `results_dir = "data/fake_results"` in `main()`, so the fake numbers don't overwrite the real ones in `results/`. Change them back afterwards. It's the same for `experiments.py`, and for `plots.py` set `results_dir = "data/fake_results"`.
 
-Unit tests (features worked out by hand, Naive Bayes, k-NN, the tree, tuning, baselines, the split and the experiment tables):
+`src/demo.py` can also read the fake file. Set `pgn_file` to it and `username` to one of the fake players, like `"player_003"`.
+
+Unit tests (features worked out by hand, Naive Bayes, k-NN, the tree, tuning, baselines, the split, the experiment tables, and the week 4 random split, calibration bins and demo parsing):
 
 ```bash
 pytest
@@ -166,10 +221,9 @@ src/
   tuning.py          5-fold cross-validation by player, to pick k and max_depth
   experiments.py     every model, every feature set, 1 to 50 games   (week 3)
   plots.py           charts for the report
+  random_split.py    random split by game vs split by player   (week 4)
+  error_analysis.py  calibration, cut-offs, dropping features, the fix for Naive Bayes   (week 4)
+  demo.py            Lichess username -> bracket probabilities game by game   (week 4)
 tools/make_fake_pgn.py   fake data for testing
 tests/                   unit tests
 ```
-
-## Still to do
-
-The random-split comparison, error analysis, and the demo. See `PLAN.md`.
